@@ -1,1 +1,1 @@
-Welcome to the Brewery wiki!
+This wiki contains documentation on how to use Brewery. Check out the sidebar for different topics.
