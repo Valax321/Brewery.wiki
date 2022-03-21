@@ -49,3 +49,5 @@ All projects must have a top level `<Project>` tag with an `Sdk` attribute telli
 Aside from these options, most toolchains will also have properties specific to them. These will be covered on the toolchain-specific wiki pages.
 
 Once a project file is written, it can be operated on by the [Brewery Project Tool](Project-Tool). See that page for more information on the Project Tool.
+
+TODO: explain how SourceRules and AssetRules works.
